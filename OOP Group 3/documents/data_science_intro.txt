@@ -1,0 +1,3 @@
+Data science is an interdisciplinary field.
+It combines statistics, programming, and machine learning.
+Data science is widely used in business and research.
